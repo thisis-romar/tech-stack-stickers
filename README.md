@@ -1,5 +1,7 @@
 # Tech Stack Stickers
 
+**[Download the 1:1 Letter production sticker sheets](docs/sticker-production-sheets.md)**
+
 ## Glyph group branches
 
 Each branch carries its ready-to-use SVGs and a provenance index in `glyphs/<group>/`.
