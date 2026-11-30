@@ -1,5 +1,33 @@
 # Tech Stack Stickers
 
+## Glyph group branches
+
+Each branch carries its ready-to-use SVGs and a provenance index in `glyphs/<group>/`.
+The shared configuration is in [glyph-groups.json](data/glyph-groups.json).
+[glyph-sources.json](data/glyph-sources.json) links to publisher artwork and records
+the sources for the new bundled SVGs and file-type icons. Other group glyphs reuse
+the checked-in SVGs and provenance from [the existing catalog](data/catalog.json).
+
+| Group | SVGs |
+| --- | ---: |
+| [Authored Languages](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/authored-languages/glyphs/authored-languages) | 8 |
+| [Tools, Libraries & Frameworks](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/tools-libraries-frameworks/glyphs/tools-libraries-frameworks) | 8 |
+| [Build, Test & Release](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/build-test-release/glyphs/build-test-release) | 15 |
+| [Infrastructure & Hosting](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/infrastructure-hosting/glyphs/infrastructure-hosting) | 13 |
+| [Data & Storage](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/data-storage/glyphs/data-storage) | 8 |
+| [Runtimes & Platforms](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/runtimes-platforms/glyphs/runtimes-platforms) | 9 |
+| [AI, ML & Data Science](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/ai-ml-data-science/glyphs/ai-ml-data-science) | 12 |
+| [Orchestration & Messaging](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/orchestration-messaging/glyphs/orchestration-messaging) | 5 |
+| [Observability & Reliability](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/observability-reliability/glyphs/observability-reliability) | 5 |
+| [Protocols, Standards & File Formats](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/protocols-standards-file-formats/glyphs/protocols-standards-file-formats) | 8 |
+| [Developer & Collaboration Platforms](https://github.com/thisis-romar/tech-stack-stickers/tree/glyphs/developer-collaboration-platforms/glyphs/developer-collaboration-platforms) | 9 |
+
+Run `npm run glyphs` from a glyph group branch to regenerate its SVGs and index from
+checked-in sources. From the shared feature branch, pass a group with
+`npm run glyphs -- --group build-test-release`. Use `--check` to verify generated
+files. This SVG command uses Node only. The existing `npm run generate` command
+still builds the main catalog and PNG exports.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## 📂 Organization Strategy

@@ -1,0 +1,46 @@
+{
+  "authored-languages": {
+    "title": "Authored Languages",
+    "slugs": ["python", "javascript", "typescript", "powershell", "html5", "shell", "makefile", "dockerfile"]
+  },
+  "tools-libraries-frameworks": {
+    "title": "Tools, Libraries & Frameworks",
+    "slugs": ["mcp", "express", "playwright", "zod", "pytest", "threedotjs", "motion", "prefect"]
+  },
+  "build-test-release": {
+    "title": "Build, Test & Release",
+    "slugs": ["vite", "webpack", "babel", "eslint", "prettier", "jest", "vitest", "pytest", "playwright", "cypress", "storybook", "githubactions", "makefile", "apachemaven", "gradle"]
+  },
+  "infrastructure-hosting": {
+    "title": "Infrastructure & Hosting",
+    "slugs": ["docker", "kubernetes", "helm", "terraform", "pulumi", "ansible", "cloudflare", "vercel", "netlify", "googlecloud", "digitalocean", "heroku", "firebase"]
+  },
+  "data-storage": {
+    "title": "Data & Storage",
+    "slugs": ["sqlite", "postgresql", "mysql", "redis", "mongodb", "neo4j", "elasticsearch", "supabase"]
+  },
+  "runtimes-platforms": {
+    "title": "Runtimes & Platforms",
+    "slugs": ["nodedotjs", "dotnet", "openjdk", "webassembly", "linux", "ubuntu", "android", "ios", "apple"]
+  },
+  "ai-ml-data-science": {
+    "title": "AI, ML & Data Science",
+    "slugs": ["openai", "huggingface", "langchain", "pytorch", "tensorflow", "scikitlearn", "pandas", "numpy", "jupyter", "opencv", "weightsandbiases", "anaconda"]
+  },
+  "orchestration-messaging": {
+    "title": "Orchestration & Messaging",
+    "slugs": ["prefect", "apacheairflow", "apachekafka", "rabbitmq", "airbyte"]
+  },
+  "observability-reliability": {
+    "title": "Observability & Reliability",
+    "slugs": ["grafana", "prometheus", "sentry", "datadog", "newrelic"]
+  },
+  "protocols-standards-file-formats": {
+    "title": "Protocols, Standards & File Formats",
+    "slugs": ["mcp", "html5", "css", "dockerfile", "makefile", "batchfile", "bicep", "webassembly"]
+  },
+  "developer-collaboration-platforms": {
+    "title": "Developer & Collaboration Platforms",
+    "slugs": ["git", "github", "gitlab", "bitbucket", "visualstudiocode", "jira", "notion", "slack", "discord"]
+  }
+}

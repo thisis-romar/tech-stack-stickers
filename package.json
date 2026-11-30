@@ -5,7 +5,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "generate": "node scripts/fetch-icons.mjs"
+    "generate": "node scripts/fetch-icons.mjs",
+    "glyphs": "node scripts/generate-glyph-group.mjs"
   },
   "dependencies": {
     "sharp": "^0.34.4",
