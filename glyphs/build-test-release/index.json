@@ -1,0 +1,162 @@
+{
+  "group": "build-test-release",
+  "title": "Build, Test & Release",
+  "glyphs": [
+    {
+      "slug": "vite",
+      "title": "Vite",
+      "source": "https://vitejs.dev",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/vite.svg",
+      "file": "vite.svg",
+      "sha256": "14bcf1d666e48fdaaa4d90a9a6469ac338a4576aef6fc37b8a59310073ef7ed1"
+    },
+    {
+      "slug": "webpack",
+      "title": "Webpack",
+      "source": "https://webpack.js.org/branding",
+      "license": {
+        "type": "custom",
+        "url": "https://js.foundation/about/governance/trademark-policy"
+      },
+      "guidelines": "https://webpack.js.org/branding",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/webpack.svg",
+      "file": "webpack.svg",
+      "sha256": "e6534b8aa732c27a962c72b7972e81f12b6d42113b8fdb90fa04875c8a43e23a"
+    },
+    {
+      "slug": "babel",
+      "title": "Babel",
+      "source": "https://github.com/babel/website/blob/93330158b6ecca1ab88d3be8dbf661f5c2da6c76/website/static/img/babel-black.svg",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/babel.svg",
+      "file": "babel.svg",
+      "sha256": "412beb1533cb6122ba2faa396f845e3b2170a701c8b8d950505818da578da0e8"
+    },
+    {
+      "slug": "eslint",
+      "title": "ESLint",
+      "source": "https://eslint.org",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/eslint.svg",
+      "file": "eslint.svg",
+      "sha256": "f45ceffbbc98f3eae36c71ec883d47a50bf006ebc9c4113cfd8fb101ec703d8f"
+    },
+    {
+      "slug": "prettier",
+      "title": "Prettier",
+      "source": "https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/prettier.svg",
+      "file": "prettier.svg",
+      "sha256": "8b88691c019870427f99e2c88953f241a41a0c006e06e61e16539df9a0e5104e"
+    },
+    {
+      "slug": "jest",
+      "title": "Jest",
+      "source": "https://jestjs.io",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/jest.svg",
+      "file": "jest.svg",
+      "sha256": "31e06b7eedcc43fde858c13811618b79997c2014fe26d4732c972637256d5c5e"
+    },
+    {
+      "slug": "vitest",
+      "title": "Vitest",
+      "source": "https://vitest.dev",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/vitest.svg",
+      "file": "vitest.svg",
+      "sha256": "385247da84bb17499360c3ea55a1e51860df16fd3026d4158c26aa95b806c848"
+    },
+    {
+      "slug": "pytest",
+      "title": "pytest",
+      "kind": "publisher",
+      "source": "https://github.com/pytest-dev/design/blob/7d3f9708bf9ad727d67bcf303d70587f009a1e58/pytest_logo/pytest_logo_notext.svg",
+      "sourceFile": "assets/source/glyphs/pytest.svg",
+      "file": "pytest.svg",
+      "sha256": "af9d2cb201a935edb3ddfa9dbc9ebf244d035dfffceb1e45678fdad32403e1b6"
+    },
+    {
+      "slug": "playwright",
+      "title": "Playwright",
+      "kind": "publisher",
+      "source": "https://github.com/microsoft/playwright.dev/blob/7cda53d919735a9075cf5432442857a6e3400d85/static/img/playwright-logo.svg",
+      "sourceFile": "assets/source/glyphs/playwright.svg",
+      "file": "playwright.svg",
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "slug": "cypress",
+      "title": "Cypress",
+      "source": "https://www.cypress.io/press-kit",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/cypress.svg",
+      "file": "cypress.svg",
+      "sha256": "73b601457af531654352563ff5cb5736a7caaab9cd02b1148f39f2c14fa232e3"
+    },
+    {
+      "slug": "storybook",
+      "title": "Storybook",
+      "source": "https://github.com/storybookjs/brand/tree/6f4d67f65f8275c53c310a73a8da6c6e96c8488c",
+      "license": {
+        "type": "MIT",
+        "url": "https://spdx.org/licenses/MIT"
+      },
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/storybook.svg",
+      "file": "storybook.svg",
+      "sha256": "fbd6daac2feed76a43ab95f48e18cd20749cf999388370a207428dcde39a8304"
+    },
+    {
+      "slug": "githubactions",
+      "title": "GitHub Actions",
+      "kind": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons/blob/2890d4bd37a8a7262442a0d558325cd040217522/icons/githubactions.svg",
+      "attribution": "Simple Icons contributors",
+      "sourceFile": "assets/source/glyphs/githubactions.svg",
+      "file": "githubactions.svg",
+      "sha256": "e8b23379b4d89e96731ae354ea9cd3d8ceddf67f411bde39853f215138843777"
+    },
+    {
+      "slug": "makefile",
+      "title": "Makefile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/makefile.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/13-makefile.svg",
+      "file": "makefile.svg",
+      "sha256": "aeda83c853da2c92f8cfc44d8d9c59639e34d13e961a066617ee2ebe745b7a3b"
+    },
+    {
+      "slug": "apachemaven",
+      "title": "Apache Maven",
+      "source": "https://apache.org/logos",
+      "license": {
+        "type": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "guidelines": "https://www.apache.org/foundation/marks",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/apachemaven.svg",
+      "file": "apachemaven.svg",
+      "sha256": "8e408a3de4c754d21ad1f6c7f9e10fbe8aff2e719818529b93fc1a366123e0aa"
+    },
+    {
+      "slug": "gradle",
+      "title": "Gradle",
+      "source": "https://gradle.com/brand",
+      "guidelines": "https://gradle.com/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/gradle.svg",
+      "file": "gradle.svg",
+      "sha256": "736228ed36c3d209c38f0027e3638715d2f09c3593e9941a761405761741b89c"
+    }
+  ]
+}
