@@ -30,3 +30,7 @@ The pie divides 67 repo–glyph matches. Percentage labels fit at 5.5 pt or larg
 | Vite | 2.99% | 2/54 (3.7%) |
 | Makefile | 2.99% | 2/54 (3.7%) |
 | Webpack | 1.49% | 1/54 (1.9%) |
+
+## Cut and color audit
+
+White backing joins on Vitest were widened and rounded. The reverse uses the updated mirrored contour.
