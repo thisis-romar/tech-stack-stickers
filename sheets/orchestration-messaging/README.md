@@ -1,0 +1,26 @@
+# Orchestration & Messaging sticker sheet
+
+5 stickers on US Letter. Each logo has a nominal 2 mm white cut border.
+
+| File | Use |
+| --- | --- |
+| [Letter SVG](sheet.svg) | Editable vector artwork on a 215.9 × 279.4 mm page |
+| [Transparent Cricut PNG](sheet-cricut.png) | 300 DPI. Set the import width to **63.84 mm** with the aspect ratio locked |
+| [PNG preview](sheet-preview.png) | View the white cut borders against a light gray background |
+
+Transparent PNG footprint **63.84 × 76.20 mm**.
+
+Artwork area follows the November 30, 2026 audit of 41 public repositories under `thisis-romar` and 13 under `EMBLEM-NLP`. The nine group sheets use 298.17 mm² of logo bounding-box area per matching repository, with an 18 mm minimum on the longest side.
+
+1 glyphs had a verified match in public default-branch files. Zero-match glyphs print at the 18 mm minimum.
+
+| Glyph | thisis-romar | EMBLEM-NLP | Combined | Logo size (mm) |
+| --- | ---: | ---: | ---: | ---: |
+| Prefect | 1/41 | 0/13 | 1/54 (1.85%) | 14.80 × 20.15 |
+| Apache Airflow | 0/41 | 0/13 | 0/54 (0.00%) | 18.00 × 18.00 |
+| Apache Kafka | 0/41 | 0/13 | 0/54 (0.00%) | 10.95 × 18.00 |
+| RabbitMQ | 0/41 | 0/13 | 0/54 (0.00%) | 18.00 × 18.00 |
+| Airbyte | 0/41 | 0/13 | 0/54 (0.00%) | 17.40 × 18.00 |
+
+[Individual SVGs and source credits](../../glyphs/orchestration-messaging/index.json)
+
