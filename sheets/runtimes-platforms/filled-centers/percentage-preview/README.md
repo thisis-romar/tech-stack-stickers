@@ -5,7 +5,9 @@
 | Back | Editable vector | 600 DPI PNG |
 | --- | --- | --- |
 | Charcoal | [SVG](back-charcoal.svg) | [PNG](back-charcoal.png) |
-| Inverted grayscale | [SVG](back-inverted.svg) | [PNG](back-inverted.png) |
+| Light gray backing | [SVG](back-inverted.svg) | [PNG](back-inverted.png) |
+
+The light version changes the backing and surrounding text. The pie, logo symbols, percentage labels, and slice markers use the same artwork on both backs.
 
 Both backs use the same 1:1 Letter registration and white trim rim as the [filled-center front](../sheet-front.svg).
 
