@@ -1,0 +1,121 @@
+{
+  "group": "ai-ml-data-science",
+  "title": "AI, ML & Data Science",
+  "glyphs": [
+    {
+      "slug": "openai",
+      "title": "OpenAI",
+      "source": "https://openai.com/brand",
+      "guidelines": "https://openai.com/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/openai.svg",
+      "file": "openai.svg",
+      "sha256": "5890740edf9098ff8d4b7b6544ab1169132f2a0964fe5a87e8e677806c74d577"
+    },
+    {
+      "slug": "huggingface",
+      "title": "Hugging Face",
+      "source": "https://huggingface.co/brand",
+      "guidelines": "https://huggingface.co/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/huggingface.svg",
+      "file": "huggingface.svg",
+      "sha256": "2d991ad7c888cc6806484ffcea7f7cd4fec30b39f52a07f72929c00cc29c7ec0"
+    },
+    {
+      "slug": "langchain",
+      "title": "LangChain",
+      "source": "https://www.langchain.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/langchain.svg",
+      "file": "langchain.svg",
+      "sha256": "01b94d66dc92cee0863ad5dd30875bbed597d0fb97e2df97a6553b446e5d30ec"
+    },
+    {
+      "slug": "pytorch",
+      "title": "PyTorch",
+      "source": "https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg",
+      "guidelines": "https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/pytorch.svg",
+      "file": "pytorch.svg",
+      "sha256": "292997863303132431cef620a6de44f8a4e47127be2d37fd271ae2bba593ba9a"
+    },
+    {
+      "slug": "tensorflow",
+      "title": "TensorFlow",
+      "source": "https://www.tensorflow.org",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/tensorflow.svg",
+      "file": "tensorflow.svg",
+      "sha256": "4c5e5b464360eb3048318db440943911aeb04807c73d3f72a0382ed8b95093b1"
+    },
+    {
+      "slug": "scikitlearn",
+      "title": "scikit-learn",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/c5ef2e985c13119001aa697e446ebb3dbcb326e5/doc/logos/scikit-learn-logo.svg",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/scikitlearn.svg",
+      "file": "scikitlearn.svg",
+      "sha256": "2a06d1f1a831b2af7befb99ba2d5e5d4d61940c4bcc61f96773c32215189c51f"
+    },
+    {
+      "slug": "pandas",
+      "title": "pandas",
+      "source": "https://pandas.pydata.org/about/citing.html",
+      "guidelines": "https://pandas.pydata.org/about/citing.html",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/pandas.svg",
+      "file": "pandas.svg",
+      "sha256": "6e87932a6a170a1c51189187bbe81b760542b0db12e4d83f127060b9693f4b6a"
+    },
+    {
+      "slug": "numpy",
+      "title": "NumPy",
+      "source": "https://numpy.org/press-kit/",
+      "guidelines": "https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/numpy.svg",
+      "file": "numpy.svg",
+      "sha256": "e724b836978e8d913037c6dd8875194cc2e573ae808773d32db6ff7aac08760d"
+    },
+    {
+      "slug": "jupyter",
+      "title": "Jupyter",
+      "source": "https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg",
+      "guidelines": "https://github.com/jupyter/design",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/jupyter.svg",
+      "file": "jupyter.svg",
+      "sha256": "6efa8c7a47e4df4a6f7c08b9f3b8dc7062b726d7754ddb914989afdf09f5cf7a"
+    },
+    {
+      "slug": "opencv",
+      "title": "OpenCV",
+      "source": "https://opencv.org/resources/media-kit/",
+      "guidelines": "https://opencv.org/resources/media-kit/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/opencv.svg",
+      "file": "opencv.svg",
+      "sha256": "b70dce570405e6c990510dd266ed58817b47634c4c9903d66602674b133a8896"
+    },
+    {
+      "slug": "weightsandbiases",
+      "title": "Weights & Biases",
+      "source": "https://wandb.ai",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/weightsandbiases.svg",
+      "file": "weightsandbiases.svg",
+      "sha256": "de9f2d9540671f2b1cc9dc9ab542df5bed24f412af4537df98e076e4233650c7"
+    },
+    {
+      "slug": "anaconda",
+      "title": "Anaconda",
+      "source": "https://www.anaconda.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/anaconda.svg",
+      "file": "anaconda.svg",
+      "sha256": "04796e739def3a4f961a7c611347b4bf1906588bde52ee5249fb00ea0356dca6"
+    }
+  ]
+}
