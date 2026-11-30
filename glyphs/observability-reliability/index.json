@@ -1,0 +1,53 @@
+{
+  "group": "observability-reliability",
+  "title": "Observability & Reliability",
+  "glyphs": [
+    {
+      "slug": "grafana",
+      "title": "Grafana",
+      "source": "https://grafana.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/grafana.svg",
+      "file": "grafana.svg",
+      "sha256": "0582758ae340703ca7f3bb2ab4ee46a92b821628673e42ce4ede829d1ab7abe4"
+    },
+    {
+      "slug": "prometheus",
+      "title": "Prometheus",
+      "source": "https://prometheus.io",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/prometheus.svg",
+      "file": "prometheus.svg",
+      "sha256": "3fc0bcfeac29e651d2431ea695db4fdee91c78622ddafab7de59bf1b48b48f69"
+    },
+    {
+      "slug": "sentry",
+      "title": "Sentry",
+      "source": "https://sentry.io/branding/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/sentry.svg",
+      "file": "sentry.svg",
+      "sha256": "50b303205eb7e55ee1958dc85160a5a567a541ad2cdd9c052aed2a82122e3d4e"
+    },
+    {
+      "slug": "datadog",
+      "title": "Datadog",
+      "source": "https://www.datadoghq.com/about/resources",
+      "guidelines": "https://www.datadoghq.com/about/resources/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/datadog.svg",
+      "file": "datadog.svg",
+      "sha256": "3bbf05b886ff57a5ef9d73a473b75398200e2957e200e5987dc1db5342896c67"
+    },
+    {
+      "slug": "newrelic",
+      "title": "New Relic",
+      "source": "https://newrelic.com/about/media-assets",
+      "guidelines": "https://newrelic.com/about/media-assets#guidelines",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/newrelic.svg",
+      "file": "newrelic.svg",
+      "sha256": "090a9ccc03174319a6eb6f05a423f5fffb6f8e816749dc7c2f440fe9991a0a6c"
+    }
+  ]
+}
