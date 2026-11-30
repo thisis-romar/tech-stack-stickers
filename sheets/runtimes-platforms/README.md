@@ -1,5 +1,7 @@
 # Runtimes & Platforms sticker sheet
 
+**[Open the updated filled-center front and back](filled-centers/README.md)**
+
 **[Open the 1:1 front-and-back proof and fit audit](actual-size/README.md)**
 
 
