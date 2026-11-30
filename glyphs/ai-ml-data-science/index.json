@@ -15,12 +15,12 @@
     {
       "slug": "huggingface",
       "title": "Hugging Face",
-      "source": "https://huggingface.co/brand",
+      "source": "https://huggingface.co/datasets/huggingface/brand-assets/blob/main/hf-logo.svg",
       "guidelines": "https://huggingface.co/brand",
-      "kind": "existing-catalog",
-      "sourceFile": "assets/svg/huggingface.svg",
+      "kind": "publisher",
+      "sourceFile": "assets/source/glyphs/huggingface.svg",
       "file": "huggingface.svg",
-      "sha256": "2d991ad7c888cc6806484ffcea7f7cd4fec30b39f52a07f72929c00cc29c7ec0"
+      "sha256": "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0"
     },
     {
       "slug": "langchain",
