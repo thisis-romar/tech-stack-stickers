@@ -1,0 +1,103 @@
+{
+  "group": "runtimes-platforms",
+  "title": "Runtimes & Platforms",
+  "glyphs": [
+    {
+      "slug": "nodedotjs",
+      "title": "Node.js",
+      "source": "https://nodejs.org/en/about/branding",
+      "guidelines": "https://nodejs.org/en/about/branding",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/nodedotjs.svg",
+      "file": "nodedotjs.svg",
+      "sha256": "7b651965a95e3250c95979764e0db2f2bdf0ebe3b1250724ed1699d8e5cfcadf"
+    },
+    {
+      "slug": "dotnet",
+      "title": ".NET",
+      "source": "https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg",
+      "license": {
+        "type": "CC0-1.0",
+        "url": "https://spdx.org/licenses/CC0-1.0"
+      },
+      "guidelines": "https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/dotnet-styleGuide-2024.pdf",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/dotnet.svg",
+      "file": "dotnet.svg",
+      "sha256": "01c7e51e5243c91e16959598d42fb868e02ee039a44ebf8426a36ca8cbb00407"
+    },
+    {
+      "slug": "openjdk",
+      "title": "OpenJDK",
+      "source": "https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg",
+      "license": {
+        "type": "BSD-3-Clause",
+        "url": "https://spdx.org/licenses/BSD-3-Clause"
+      },
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/openjdk.svg",
+      "file": "openjdk.svg",
+      "sha256": "c248999ceff5d7c218d434ef86fe9fcfe76d263e0211f333316a9fdfe4e771e3"
+    },
+    {
+      "slug": "webassembly",
+      "title": "WebAssembly",
+      "source": "https://webassembly.org",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/webassembly.svg",
+      "file": "webassembly.svg",
+      "sha256": "6141066e34ece1216b97d0cb55b2d23002851c5de0e4aad5a142f059a2d2bbfd"
+    },
+    {
+      "slug": "linux",
+      "title": "Linux",
+      "source": "https://www.linuxfoundation.org/the-linux-mark/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/linux.svg",
+      "file": "linux.svg",
+      "sha256": "a5fefb77c667c6f43a3c7d180616bd6ab3c95f5b11cdf92d85e952f87156f5f0"
+    },
+    {
+      "slug": "ubuntu",
+      "title": "Ubuntu",
+      "source": "https://design.ubuntu.com/resources",
+      "guidelines": "https://design.ubuntu.com/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/ubuntu.svg",
+      "file": "ubuntu.svg",
+      "sha256": "c4890fd05f77eb666494ac7567181e0340a95249b251a07850863d21684205ab"
+    },
+    {
+      "slug": "android",
+      "title": "Android",
+      "source": "https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups",
+      "license": {
+        "type": "CC-BY-3.0",
+        "url": "https://spdx.org/licenses/CC-BY-3.0"
+      },
+      "guidelines": "https://developer.android.com/distribute/marketing-tools/brand-guidelines#brand-android",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/android.svg",
+      "file": "android.svg",
+      "sha256": "de884742e11fc52a250b959bd21e10b4ed2004e8ba3986fdb00361cf4c08d369"
+    },
+    {
+      "slug": "ios",
+      "title": "iOS",
+      "source": "https://en.wikipedia.org/wiki/IOS",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/ios.svg",
+      "file": "ios.svg",
+      "sha256": "26f7553e6e6f8f8b159651f4bd3e82350567f54b7da368186bff18871f732d93"
+    },
+    {
+      "slug": "apple",
+      "title": "Apple",
+      "source": "https://www.apple.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/apple.svg",
+      "file": "apple.svg",
+      "sha256": "f53100b088d89dbd4d599146803f1ef1b052c3c5913cbb4aaadd059c77e74c5f"
+    }
+  ]
+}
