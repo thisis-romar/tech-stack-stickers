@@ -1,0 +1,82 @@
+{
+  "group": "data-storage",
+  "title": "Data & Storage",
+  "glyphs": [
+    {
+      "slug": "sqlite",
+      "title": "SQLite",
+      "source": "https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/sqlite.svg",
+      "file": "sqlite.svg",
+      "sha256": "51d65cfb05f3f71da3b7b25bb5285a5805eaebbd702711ba022263eac4460b83"
+    },
+    {
+      "slug": "postgresql",
+      "title": "PostgreSQL",
+      "source": "https://wiki.postgresql.org/wiki/Logo",
+      "guidelines": "https://www.postgresql.org/about/policies/trademarks/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/postgresql.svg",
+      "file": "postgresql.svg",
+      "sha256": "3c57f0f062f96da828d91b8a9ecfb06e2575212e2c510d964f5ccb0775833f92"
+    },
+    {
+      "slug": "mysql",
+      "title": "MySQL",
+      "source": "https://www.mysql.com/about/legal/logos.html",
+      "guidelines": "https://www.mysql.com/about/legal/logos.html",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/mysql.svg",
+      "file": "mysql.svg",
+      "sha256": "a284cf0ac5e6b40703893feba58469d225410f7d51300742ed243116d022263f"
+    },
+    {
+      "slug": "redis",
+      "title": "Redis",
+      "source": "https://redis.io/brand-guidelines",
+      "guidelines": "https://redis.io/brand-guidelines",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/redis.svg",
+      "file": "redis.svg",
+      "sha256": "7aa2cd5c84415ed0abd3bdeb348cf461b5f07ac015c17bfeb7ebf6caff31d8f2"
+    },
+    {
+      "slug": "mongodb",
+      "title": "MongoDB",
+      "source": "https://www.mongodb.com/pressroom",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/mongodb.svg",
+      "file": "mongodb.svg",
+      "sha256": "aba861aa76bcd8514b901951c32a7fd0bc73e008af0bcb5381119ff1cf1035f3"
+    },
+    {
+      "slug": "neo4j",
+      "title": "Neo4j",
+      "source": "https://neo4j.com/brand/#logo",
+      "guidelines": "https://neo4j.com/brand/#logo",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/neo4j.svg",
+      "file": "neo4j.svg",
+      "sha256": "9e764c4b2e43c502cfe1eae048d1f7a69430986a9d483ee8b282f2e6f1ca4f84"
+    },
+    {
+      "slug": "elasticsearch",
+      "title": "Elasticsearch",
+      "source": "https://www.elastic.co/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/elasticsearch.svg",
+      "file": "elasticsearch.svg",
+      "sha256": "8ef1c12d3ace97f06513adc9eb4b7e14f2204fef39f51e21539666ef858996f9"
+    },
+    {
+      "slug": "supabase",
+      "title": "Supabase",
+      "source": "https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/supabase.svg",
+      "file": "supabase.svg",
+      "sha256": "191193df8bb9242f3dfb93a2f3fff5220ff09524e7c7f2c68bfb65b10b75ba32"
+    }
+  ]
+}
