@@ -1,0 +1,99 @@
+{
+  "group": "authored-languages",
+  "title": "Authored Languages",
+  "glyphs": [
+    {
+      "slug": "python",
+      "title": "Python",
+      "kind": "publisher",
+      "source": "https://www.python.org/community/logos/",
+      "sourceFile": "examples/thisis-romar/logos/02-python.svg",
+      "file": "python.svg",
+      "sha256": "0fbc67b5c1b0255b2be2e322d9688c6f880580c97fe3d460d9a8727c7fbb4b67"
+    },
+    {
+      "slug": "javascript",
+      "title": "JavaScript",
+      "kind": "community-mark",
+      "source": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+      "attribution": "Chris Williams",
+      "sourceFile": "examples/thisis-romar/logos/05-javascript.svg",
+      "file": "javascript.svg",
+      "sha256": "91703e90acbae123c3e4e44ba4a35986b37d6f51c2fcb99cc955364834fb7c34"
+    },
+    {
+      "slug": "typescript",
+      "title": "TypeScript",
+      "kind": "publisher",
+      "source": "https://www.typescriptlang.org/branding/",
+      "sourceFile": "examples/thisis-romar/logos/06-typescript.svg",
+      "file": "typescript.svg",
+      "sha256": "f4510952687fa365b9f5149ea84f47d7f2ba759cec6bc1bf0821ddb4dfe259bc"
+    },
+    {
+      "slug": "powershell",
+      "title": "PowerShell",
+      "kind": "publisher",
+      "source": "https://github.com/PowerShell/PowerShell/blob/5fe72b3dfa98de0512497e1f4e4d8aaba99ecd59/assets/powershell_128.svg",
+      "sourceFile": "examples/thisis-romar/logos/03-powershell.svg",
+      "file": "powershell.svg",
+      "sha256": "f3dc4763d8c9a4857bc0c11cd614fa4b531c70e4e0d774bbca75c5c0b3ea6dc1"
+    },
+    {
+      "slug": "html5",
+      "title": "HTML5",
+      "kind": "publisher",
+      "source": "https://www.w3.org/html/logo/",
+      "attribution": "W3C",
+      "license": {
+        "type": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceFile": "examples/thisis-romar/logos/04-html5.svg",
+      "file": "html5.svg",
+      "sha256": "b8f0837786006b5e03ddf821cdf1ac840b83185c491a0b76e6c60d179d09e55f"
+    },
+    {
+      "slug": "shell",
+      "title": "Shell",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/shell.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/09-shell.svg",
+      "file": "shell.svg",
+      "sha256": "381529fc1b5d6a2fe0a1c4720ccb2532a78921b613d75023d850fd7346ad58aa"
+    },
+    {
+      "slug": "makefile",
+      "title": "Makefile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/makefile.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/13-makefile.svg",
+      "file": "makefile.svg",
+      "sha256": "aeda83c853da2c92f8cfc44d8d9c59639e34d13e961a066617ee2ebe745b7a3b"
+    },
+    {
+      "slug": "dockerfile",
+      "title": "Dockerfile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/docker.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/10-dockerfile.svg",
+      "file": "dockerfile.svg",
+      "sha256": "ab5c69833501f66814ca6acb21f305e713a886a3e6f5101161a9d58193ab724d"
+    }
+  ]
+}
