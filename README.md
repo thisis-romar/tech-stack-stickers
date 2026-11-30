@@ -1,5 +1,8 @@
 # Tech Stack Stickers
 
+**[Open the US Letter sticker sheet](sheets/observability-reliability/README.md)**
+
+
 ## Glyph group branches
 
 Each branch carries its ready-to-use SVGs and a provenance index in `glyphs/<group>/`.
