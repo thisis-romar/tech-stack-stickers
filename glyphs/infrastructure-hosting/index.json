@@ -1,0 +1,131 @@
+{
+  "group": "infrastructure-hosting",
+  "title": "Infrastructure & Hosting",
+  "glyphs": [
+    {
+      "slug": "docker",
+      "title": "Docker",
+      "source": "https://www.docker.com/company/newsroom/media-resources",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/docker.svg",
+      "file": "docker.svg",
+      "sha256": "91e377406c14b2ffc5d2aded82fd54aa57a6a3dd928303b6aeb3f6d6775e1134"
+    },
+    {
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "source": "https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/kubernetes.svg",
+      "file": "kubernetes.svg",
+      "sha256": "4889ec9c57f0d8afef5290b8c948624f3bb50b7a0d69fe245dce181589f0b9a1"
+    },
+    {
+      "slug": "helm",
+      "title": "Helm",
+      "source": "https://helm.sh",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/helm.svg",
+      "file": "helm.svg",
+      "sha256": "834b4129d5e5c7ff768763db8daa7da9e9bad80f3e3bfa4581deb77913db9c05"
+    },
+    {
+      "slug": "terraform",
+      "title": "Terraform",
+      "source": "https://www.hashicorp.com/brand",
+      "guidelines": "https://www.hashicorp.com/brand",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/terraform.svg",
+      "file": "terraform.svg",
+      "sha256": "a4bb5e98e89e2aa51ff23ad92a8b0aa7c692c6e104c9088f0c0d11ea8eb3cdcb"
+    },
+    {
+      "slug": "pulumi",
+      "title": "Pulumi",
+      "source": "https://www.pulumi.com",
+      "guidelines": "https://www.pulumi.com/brand/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/pulumi.svg",
+      "file": "pulumi.svg",
+      "sha256": "10997489d7424ef7dfd5099e503f57b79daa9da76831587d41021ac3da2280fc"
+    },
+    {
+      "slug": "ansible",
+      "title": "Ansible",
+      "source": "https://www.ansible.com/logos",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/ansible.svg",
+      "file": "ansible.svg",
+      "sha256": "acee443ac7073d2aef2b620715bf77b54937ef460a224b0e82778b4fadea7d9b"
+    },
+    {
+      "slug": "cloudflare",
+      "title": "Cloudflare",
+      "source": "https://www.cloudflare.com/logo/",
+      "guidelines": "https://www.cloudflare.com/trademark/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/cloudflare.svg",
+      "file": "cloudflare.svg",
+      "sha256": "d285df63d86ee9297524ba0e2d2a735e2d31387d022b97a9cf0b889c944cc529"
+    },
+    {
+      "slug": "vercel",
+      "title": "Vercel",
+      "source": "https://vercel.com/geist/brands",
+      "guidelines": "https://vercel.com/geist/brands",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/vercel.svg",
+      "file": "vercel.svg",
+      "sha256": "980a4fb3389a0757c83984138b3114e7676e3edb6211b4f9b77223947c2a0dac"
+    },
+    {
+      "slug": "netlify",
+      "title": "Netlify",
+      "source": "https://www.netlify.com/press/",
+      "guidelines": "https://www.netlify.com/press/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/netlify.svg",
+      "file": "netlify.svg",
+      "sha256": "86ef05a5658f3697dfe57d785109a8e89bbdff1b19887a8eb0d687ef3adc230b"
+    },
+    {
+      "slug": "googlecloud",
+      "title": "Google Cloud",
+      "source": "https://cloud.google.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/googlecloud.svg",
+      "file": "googlecloud.svg",
+      "sha256": "40a3cd7ad8cfd72643795aff4663c858e4aa9bdb2099ecea71462468b368729d"
+    },
+    {
+      "slug": "digitalocean",
+      "title": "DigitalOcean",
+      "source": "https://www.digitalocean.com/press/",
+      "guidelines": "https://www.digitalocean.com/press/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/digitalocean.svg",
+      "file": "digitalocean.svg",
+      "sha256": "959d277a853c5596b37b68e7f5322bf27e0667f94f60abfaa88ec7f39592f5f5"
+    },
+    {
+      "slug": "heroku",
+      "title": "Heroku",
+      "source": "https://devcenter.heroku.com/articles/heroku-brand-guidelines#logos",
+      "guidelines": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/heroku.svg",
+      "file": "heroku.svg",
+      "sha256": "e63a461f490c03ee83408b748d9a67e59947b0b52fdd266c651bb9fd99f31759"
+    },
+    {
+      "slug": "firebase",
+      "title": "Firebase",
+      "source": "https://firebase.google.com/brand-guidelines",
+      "guidelines": "https://firebase.google.com/brand-guidelines",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/firebase.svg",
+      "file": "firebase.svg",
+      "sha256": "50f5d7142aa51db6337151d2dcfbae76ef24543469c1b3a5fe49bb06f38e479f"
+    }
+  ]
+}
