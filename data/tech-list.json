@@ -121,5 +121,13 @@
   "datadog",
   "airbyte",
   "apacheairflow",
-  "d3"
+  "d3",
+  "csharp",
+  "powershell",
+  "bicep",
+  "shell",
+  "dockerfile",
+  "openscad",
+  "batchfile",
+  "makefile"
 ]

@@ -863,5 +863,93 @@
     "title": "D3",
     "hex": "F9A03C",
     "source": "https://github.com/d3/d3-logo/tree/6d9c471aa852033501d00ca63fe73d9f8be82d1d"
+  },
+  {
+    "slug": "csharp",
+    "title": "C#",
+    "hex": "0288D1",
+    "source": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/icons/csharp.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/LICENSE"
+    },
+    "attribution": "Material Icon Theme contributors"
+  },
+  {
+    "slug": "powershell",
+    "title": "PowerShell",
+    "hex": "03A9F4",
+    "source": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/icons/powershell.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/LICENSE"
+    },
+    "attribution": "Material Icon Theme contributors"
+  },
+  {
+    "slug": "bicep",
+    "title": "Bicep",
+    "hex": "0078D4",
+    "source": "https://github.com/Azure/bicep/blob/3f4e02f265cf2d02dd4984413c8fa2a47ec9172e/docs/images/BicepLogoImage.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/Azure/bicep/blob/3f4e02f265cf2d02dd4984413c8fa2a47ec9172e/LICENSE"
+    },
+    "attribution": "Microsoft Corporation"
+  },
+  {
+    "slug": "shell",
+    "title": "Shell",
+    "hex": "FF7043",
+    "source": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/icons/console.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/LICENSE"
+    },
+    "attribution": "Material Icon Theme contributors"
+  },
+  {
+    "slug": "dockerfile",
+    "title": "Dockerfile",
+    "hex": "0288D1",
+    "source": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/icons/docker.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/LICENSE"
+    },
+    "attribution": "Material Icon Theme contributors"
+  },
+  {
+    "slug": "openscad",
+    "title": "OpenSCAD",
+    "hex": "F6CE2E",
+    "source": "https://github.com/vscode-icons/vscode-icons/blob/ccb434869afa685bdec4149f91cf9db78f341c2e/icons/file_type_openscad.svg",
+    "license": {
+      "type": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "attribution": "VSCode Icons contributors, based on the OpenSCAD logo by Marius Kintel"
+  },
+  {
+    "slug": "batchfile",
+    "title": "Batchfile",
+    "hex": "1E66F5",
+    "source": "https://github.com/catppuccin/vscode-icons/blob/b6915da9f6889b683a110aa747de96c2820a537d/icons/latte/batch.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/catppuccin/vscode-icons/blob/b6915da9f6889b683a110aa747de96c2820a537d/LICENSE"
+    },
+    "attribution": "Catppuccin and thang-nm"
+  },
+  {
+    "slug": "makefile",
+    "title": "Makefile",
+    "hex": "EF5350",
+    "source": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/icons/makefile.svg",
+    "license": {
+      "type": "MIT",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/26aa41bcf6bd50dd849b597423b9a5b12bf92c04/LICENSE"
+    },
+    "attribution": "Material Icon Theme contributors"
   }
 ]

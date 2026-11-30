@@ -29,14 +29,14 @@ Quick access when you know exactly which icon you need
 Pipeline to compile a curated list of tech stack logos and export high-resolution **FULL-COLOR** SVG and PNG sticker assets in three sizes (Small, Medium, Large).
 
 ## ✅ Project Status
-- **123 tech stack icons** successfully generated
-- All icons exported in **FULL BRAND COLORS**
+- **131 tech stack icons** successfully generated
+- Simple Icons artwork uses its listed colors. Additional icon sources retain their original SVG colors.
 - 3 PNG sizes per icon (Small/Medium/Large)
-- Total assets: 123 SVGs + 369 PNGs
+- Total assets: 131 SVGs + 393 PNGs
 
 ## 🗂️ Asset Organization Proposals
 
-This repository includes **4 different categorization schemes** for organizing the tech stack icons, each on a separate branch. All proposals include the same 123 icons but organize them into different category folders to suit different use cases.
+This repository includes **4 different categorization schemes** for organizing the tech stack icons, each on a separate branch. The proposal branches organize the original 123 icon set into different category folders.
 
 ### Available Proposals
 
@@ -70,7 +70,7 @@ Each proposal's category definitions are stored in `data/category-mappings.json`
 📊 **See [PROPOSALS_COMPARISON.md](PROPOSALS_COMPARISON.md) for detailed comparison** of all 4 schemes with category breakdowns and recommendations.
 
 ## Goals
-- Source icons from the Simple Icons catalog (permissive, vector SVGs with official brand colors).
+- Use Simple Icons and bundled, credited SVGs for additional languages and file types.
 - Export: SVG originals with injected brand colors and PNGs at three sizes suitable for sticker printing.
 - Sizing: ensure 5x Large stickers fit on a 15" laptop lid without overlapping when arranged reasonably.
 
@@ -88,10 +88,11 @@ Each proposal's category definitions are stored in `data/category-mappings.json`
 Note: PNG export sizes are the longest dimension, preserving aspect ratio.
 
 ## Color Implementation
-All icons include their official brand colors:
-- **SVG**: `fill="#HEX"` injected into all `<path>` elements
+The generator keeps the chosen color treatment for each source:
+- **Simple Icons SVGs**: `fill="#HEX"` applied from upstream metadata
+- **Bundled SVGs**: source paths, fills, and gradients preserved
 - **PNG**: Rendered from colorized SVG using Sharp library
-- Colors sourced from Simple Icons official metadata
+- Representative colors recorded in `data/catalog.json`
 
 Sample colors:
 - JavaScript: #F7DF1E (bright yellow)
@@ -110,8 +111,9 @@ Sample colors:
    - Catalog: `data/catalog.json` (metadata with hex colors, sources, licenses)
 
 ## Tech Stack Coverage
-123 icons across:
-- **Languages**: JavaScript, TypeScript, Python, Go, Rust, Java (OpenJDK), C, C++, Scala, Kotlin, Swift, Dart, PHP, Ruby, Elixir, Erlang, Crystal
+Includes the following groups:
+- **Languages**: JavaScript, TypeScript, Python, Go, Rust, Java (OpenJDK), C, C++, Scala, Kotlin, Swift, Dart, PHP, Ruby, Elixir, Erlang, Crystal, C#, PowerShell, Bicep, Shell, and OpenSCAD
+- **Build and script formats**: Dockerfile, Batchfile, Makefile
 - **Frameworks**: React, Next.js, Vue, Nuxt, Svelte, Angular, Solid, Qwik, Astro, Django, Flask, FastAPI, Laravel, Symfony, Rails, Phoenix, Spring, Flutter
 - **Tools**: Docker, Kubernetes, Terraform, Ansible, Webpack, Vite, Babel, ESLint, Prettier, Jest, Cypress, Storybook
 - **Databases**: PostgreSQL, MySQL, MongoDB, Redis, SQLite, Neo4j, Elasticsearch
@@ -122,16 +124,16 @@ Sample colors:
 ## Legal
 - Brand marks are trademarks of their respective owners. Review brand guidelines before commercial printing.
 - Simple Icons provides brand marks as SVG; check `data/catalog.json` for each icon's license metadata and source URL.
-- This project uses Simple Icons under their respective licenses (most are CC0 or permissive).
+- Bundled artwork has pinned source and license links in [`data/additional-icons.json`](data/additional-icons.json). See [additional artwork notices](assets/source/THIRD_PARTY_NOTICES.md) for credits and license terms.
 
 ## Files Generated
 ```
 assets/
-├── svg/              # 123 colorized SVG files
+├── svg/              # 131 sticker SVG files
 └── png/
-    ├── small/        # 123 × 375px PNGs
-    ├── medium/       # 123 × 525px PNGs
-    └── large/        # 123 × 750px PNGs
+    ├── small/        # 131 × 375px PNGs
+    ├── medium/       # 131 × 525px PNGs
+    └── large/        # 131 × 750px PNGs
 data/
 └── catalog.json      # Icon metadata (title, hex, source, license)
 ```

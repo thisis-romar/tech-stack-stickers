@@ -10,6 +10,8 @@ const __dirname = path.dirname(__filename);
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data', 'tech-list.json');
+const ADDITIONAL_ICONS = path.join(ROOT, 'data', 'additional-icons.json');
+const SOURCE_SVG = path.join(ROOT, 'assets', 'source');
 const OUT_SVG = path.join(ROOT, 'assets', 'svg');
 const OUT_PNG = {
   small: path.join(ROOT, 'assets', 'png', 'small'),
@@ -66,26 +68,33 @@ async function writePNGs(slug, coloredSvg, sizes = PNG_SIZES) {
 
 async function main() {
   await ensureDirs();
-  const raw = await fs.readFile(DATA, 'utf8');
-  const slugs = JSON.parse(raw);
+  const [techListJson, additionalIconsJson] = await Promise.all([
+    fs.readFile(DATA, 'utf8'),
+    fs.readFile(ADDITIONAL_ICONS, 'utf8'),
+  ]);
+  const slugs = JSON.parse(techListJson);
+  const additionalIcons = new Map(JSON.parse(additionalIconsJson).map(icon => [icon.slug, icon]));
 
   const missing = [];
   const catalog = [];
   let ok = 0;
 
   for (const slug of slugs) {
-    const icon = getIconBySlug(slug);
+    const bundled = additionalIcons.get(slug);
+    const icon = bundled ?? getIconBySlug(slug);
     if (!icon) {
       missing.push(slug);
       continue;
     }
-    const { svg, hex, title, source, guidelines, license } = icon;
-    const coloredSvg = colorizeIcon(svg, hex);
-    
-    await writeSVG(slug, coloredSvg);
-    await writePNGs(slug, coloredSvg);
-    
-    catalog.push({ slug, title, hex, source, guidelines, license });
+    const { hex, title, source, guidelines, license, attribution } = icon;
+    const stickerSvg = bundled
+      ? await fs.readFile(path.join(SOURCE_SVG, `${slug}.svg`), 'utf8')
+      : colorizeIcon(icon.svg, hex);
+
+    await writeSVG(slug, stickerSvg);
+    await writePNGs(slug, stickerSvg);
+
+    catalog.push({ slug, title, hex, source, guidelines, license, attribution });
     ok += 1;
     process.stdout.write(`\rGenerated: ${ok}/${slugs.length} (${title})`);
   }
