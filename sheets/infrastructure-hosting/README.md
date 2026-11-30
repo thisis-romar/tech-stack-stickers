@@ -1,5 +1,8 @@
 # Infrastructure & Hosting sticker sheet
 
+**[Open the 1:1 front-and-back proof and fit audit](actual-size/README.md)**
+
+
 13 stickers on US Letter. Each logo has a nominal 2 mm white cut border.
 
 | File | Use |
