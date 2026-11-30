@@ -1,5 +1,7 @@
 # Sticker production sheets
 
+**[See exactly which repos contribute to each sticker percentage](sticker-repository-evidence.md)**
+
 84 stickers across nine US Letter sheets. Each sheet includes the matching 1:1 front, light gray back, charcoal back, and a preview. The light and charcoal backs use the same pie artwork, labels, and mirrored cut paths.
 
 | Sheet | Stickers | Preview | Light-back duplex | Meet digital sizing targets |
