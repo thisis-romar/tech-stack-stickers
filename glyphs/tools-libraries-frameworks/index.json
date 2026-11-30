@@ -1,0 +1,82 @@
+{
+  "group": "tools-libraries-frameworks",
+  "title": "Tools, Libraries & Frameworks",
+  "glyphs": [
+    {
+      "slug": "mcp",
+      "title": "Model Context Protocol",
+      "kind": "publisher",
+      "source": "https://github.com/modelcontextprotocol/docs/blob/573dc60c2e7aab2605b29d0bf27194aa7b02e4fb/favicon.svg",
+      "sourceFile": "assets/source/glyphs/mcp.svg",
+      "file": "mcp.svg",
+      "sha256": "05f47fb3ffb7323bdbf6b397330229a7f32a3a1f2d17365e748f8777a82dd6c0"
+    },
+    {
+      "slug": "express",
+      "title": "Express",
+      "kind": "publisher",
+      "source": "https://github.com/expressjs/expressjs.com/blob/fd01e6bd588b9c3428f5ef593688275cc8dd21a8/public/images/logos/logo-white.svg",
+      "guidelines": "https://expressjs.com/en/resources/community/#glyph",
+      "sourceFile": "assets/source/glyphs/express.svg",
+      "file": "express.svg",
+      "sha256": "e73c8a8a9c67a7daabb3a851f847ad83b7148e16b2a40a8dd34992f027c9397b"
+    },
+    {
+      "slug": "playwright",
+      "title": "Playwright",
+      "kind": "publisher",
+      "source": "https://github.com/microsoft/playwright.dev/blob/7cda53d919735a9075cf5432442857a6e3400d85/static/img/playwright-logo.svg",
+      "sourceFile": "assets/source/glyphs/playwright.svg",
+      "file": "playwright.svg",
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "slug": "zod",
+      "title": "Zod",
+      "kind": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons/blob/2890d4bd37a8a7262442a0d558325cd040217522/icons/zod.svg",
+      "attribution": "Simple Icons contributors",
+      "sourceFile": "assets/source/glyphs/zod.svg",
+      "file": "zod.svg",
+      "sha256": "e8808a8b34a76aa064ca1b5b378d4f73cbc7690303f1e4a1c864d2ad08b712b3"
+    },
+    {
+      "slug": "pytest",
+      "title": "pytest",
+      "kind": "publisher",
+      "source": "https://github.com/pytest-dev/design/blob/7d3f9708bf9ad727d67bcf303d70587f009a1e58/pytest_logo/pytest_logo_notext.svg",
+      "sourceFile": "assets/source/glyphs/pytest.svg",
+      "file": "pytest.svg",
+      "sha256": "af9d2cb201a935edb3ddfa9dbc9ebf244d035dfffceb1e45678fdad32403e1b6"
+    },
+    {
+      "slug": "threedotjs",
+      "title": "Three.js",
+      "kind": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons/blob/2890d4bd37a8a7262442a0d558325cd040217522/icons/threedotjs.svg",
+      "attribution": "Simple Icons contributors",
+      "sourceFile": "assets/source/glyphs/threedotjs.svg",
+      "file": "threedotjs.svg",
+      "sha256": "813981f4cc6a24d82d9aba0af0ac5f3678b249dc035b519d8dc3759fa5b360ec"
+    },
+    {
+      "slug": "motion",
+      "title": "Motion",
+      "kind": "publisher",
+      "source": "https://motion.dev/favicon.svg",
+      "sourceFile": "assets/source/glyphs/motion.svg",
+      "file": "motion.svg",
+      "sha256": "01958f3da9eb8e0529fdb561bdd314853f20728fefdddbf4fc2d784160bdfa9d"
+    },
+    {
+      "slug": "prefect",
+      "title": "Prefect",
+      "kind": "publisher",
+      "source": "https://www.prefect.io/brand/prefect-logo-2026.svg",
+      "guidelines": "https://www.prefect.io/brand-assets",
+      "sourceFile": "assets/source/glyphs/prefect.svg",
+      "file": "prefect.svg",
+      "sha256": "6731524bedc8d94e75b06a346e9c6e63d9e9b15ed02c649703f3e876c3b4d7cd"
+    }
+  ]
+}
