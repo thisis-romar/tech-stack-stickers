@@ -1,5 +1,7 @@
 # Infrastructure & Hosting sticker sheet
 
+**[Open the final 1:1 production assets](production/README.md)**
+
 **[Open the 1:1 front-and-back proof and fit audit](actual-size/README.md)**
 
 
