@@ -1,0 +1,98 @@
+{
+  "group": "protocols-standards-file-formats",
+  "title": "Protocols, Standards & File Formats",
+  "glyphs": [
+    {
+      "slug": "mcp",
+      "title": "Model Context Protocol",
+      "kind": "publisher",
+      "source": "https://github.com/modelcontextprotocol/docs/blob/573dc60c2e7aab2605b29d0bf27194aa7b02e4fb/favicon.svg",
+      "sourceFile": "assets/source/glyphs/mcp.svg",
+      "file": "mcp.svg",
+      "sha256": "05f47fb3ffb7323bdbf6b397330229a7f32a3a1f2d17365e748f8777a82dd6c0"
+    },
+    {
+      "slug": "html5",
+      "title": "HTML5",
+      "kind": "publisher",
+      "source": "https://www.w3.org/html/logo/",
+      "attribution": "W3C",
+      "license": {
+        "type": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceFile": "examples/thisis-romar/logos/04-html5.svg",
+      "file": "html5.svg",
+      "sha256": "b8f0837786006b5e03ddf821cdf1ac840b83185c491a0b76e6c60d179d09e55f"
+    },
+    {
+      "slug": "css",
+      "title": "CSS",
+      "kind": "publisher",
+      "source": "https://github.com/CSS-Next/logo.css",
+      "sourceFile": "examples/thisis-romar/logos/08-css.svg",
+      "file": "css.svg",
+      "sha256": "3c166feb60c368ae27716358b4629f766fc6308e13ea1fadc329c7bccb69980c"
+    },
+    {
+      "slug": "dockerfile",
+      "title": "Dockerfile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/docker.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/10-dockerfile.svg",
+      "file": "dockerfile.svg",
+      "sha256": "ab5c69833501f66814ca6acb21f305e713a886a3e6f5101161a9d58193ab724d"
+    },
+    {
+      "slug": "makefile",
+      "title": "Makefile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/makefile.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/13-makefile.svg",
+      "file": "makefile.svg",
+      "sha256": "aeda83c853da2c92f8cfc44d8d9c59639e34d13e961a066617ee2ebe745b7a3b"
+    },
+    {
+      "slug": "batchfile",
+      "title": "Batchfile",
+      "kind": "file-type-icon",
+      "source": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/icons/windows.svg",
+      "attribution": "Jesse Weed and Seti UI contributors",
+      "license": {
+        "type": "MIT",
+        "url": "https://github.com/jesseweed/seti-ui/blob/2d6c5e68b4ded73c92dac291845ee44e1182d511/LICENSE.md"
+      },
+      "sourceFile": "examples/thisis-romar/logos/12-batchfile.svg",
+      "file": "batchfile.svg",
+      "sha256": "b2463ce14ab6cba08a484b74095c6e961d961092c63afd707bd497e63ef665b5"
+    },
+    {
+      "slug": "bicep",
+      "title": "Bicep",
+      "kind": "publisher",
+      "source": "https://github.com/Azure/bicep/blob/3f4e02f265cf2d02dd4984413c8fa2a47ec9172e/docs/images/BicepLogoImage.svg",
+      "sourceFile": "examples/thisis-romar/logos/07-bicep.svg",
+      "file": "bicep.svg",
+      "sha256": "05430582418256253f69b3207653d13afe96b42c7959e5a49b1a9c7da45956be"
+    },
+    {
+      "slug": "webassembly",
+      "title": "WebAssembly",
+      "source": "https://webassembly.org",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/webassembly.svg",
+      "file": "webassembly.svg",
+      "sha256": "6141066e34ece1216b97d0cb55b2d23002851c5de0e4aad5a142f059a2d2bbfd"
+    }
+  ]
+}
