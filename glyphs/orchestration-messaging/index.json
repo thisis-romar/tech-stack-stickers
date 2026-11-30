@@ -1,0 +1,63 @@
+{
+  "group": "orchestration-messaging",
+  "title": "Orchestration & Messaging",
+  "glyphs": [
+    {
+      "slug": "prefect",
+      "title": "Prefect",
+      "kind": "publisher",
+      "source": "https://www.prefect.io/brand/prefect-logo-2026.svg",
+      "guidelines": "https://www.prefect.io/brand-assets",
+      "sourceFile": "assets/source/glyphs/prefect.svg",
+      "file": "prefect.svg",
+      "sha256": "6731524bedc8d94e75b06a346e9c6e63d9e9b15ed02c649703f3e876c3b4d7cd"
+    },
+    {
+      "slug": "apacheairflow",
+      "title": "Apache Airflow",
+      "source": "https://apache.org/logos",
+      "license": {
+        "type": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "guidelines": "https://www.apache.org/foundation/marks",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/apacheairflow.svg",
+      "file": "apacheairflow.svg",
+      "sha256": "2fcd9ceba0dc13efb538bce12523dd41e3566589d17693d728ec79e277484a0c"
+    },
+    {
+      "slug": "apachekafka",
+      "title": "Apache Kafka",
+      "source": "https://apache.org/logos",
+      "license": {
+        "type": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "guidelines": "https://www.apache.org/foundation/marks",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/apachekafka.svg",
+      "file": "apachekafka.svg",
+      "sha256": "ee761f020d62b63ea58510da0e6447bd513557ee5aee522c130d64750984edbc"
+    },
+    {
+      "slug": "rabbitmq",
+      "title": "RabbitMQ",
+      "source": "https://www.rabbitmq.com",
+      "guidelines": "https://www.rabbitmq.com/trademark-guidelines.html",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/rabbitmq.svg",
+      "file": "rabbitmq.svg",
+      "sha256": "2b8b982560bfb474ce3d647c3d0b389fb628e4fdda2c3bffcf3dcbef2ab5a8d5"
+    },
+    {
+      "slug": "airbyte",
+      "title": "Airbyte",
+      "source": "https://airbyte.com",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/airbyte.svg",
+      "file": "airbyte.svg",
+      "sha256": "f29fe96053efc3c7c1e46c50605d37880af910c27acaa99c8158df013001321a"
+    }
+  ]
+}
