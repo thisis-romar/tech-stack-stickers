@@ -1,5 +1,7 @@
 # Developer & Collaboration Platforms with filled centers at 1:1
 
+**[Compare charcoal and inverted grayscale backs with pie percentages](percentage-preview/README.md)**
+
 **9 sticker backs on one US Letter pair.** White backing fills the centers of GitHub. The glyph artwork retains its original scale and the 2 mm exterior offset.
 
 | Proof and source | File |
