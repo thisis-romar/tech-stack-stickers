@@ -1,0 +1,101 @@
+{
+  "group": "developer-collaboration-platforms",
+  "title": "Developer & Collaboration Platforms",
+  "glyphs": [
+    {
+      "slug": "git",
+      "title": "Git",
+      "kind": "publisher",
+      "source": "https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg",
+      "attribution": "Jason Long",
+      "guidelines": "https://git-scm.com/downloads/logos",
+      "license": {
+        "type": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceFile": "assets/source/glyphs/git.svg",
+      "file": "git.svg",
+      "sha256": "1080a5430edb6278dc03e4b04efc16c8bed5b943408d648ad721a28836814220"
+    },
+    {
+      "slug": "github",
+      "title": "GitHub",
+      "source": "https://github.com/logos",
+      "guidelines": "https://github.com/logos",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/github.svg",
+      "file": "github.svg",
+      "sha256": "7291be4a74099913d72ab85677dabcf69a7b1bef6c47e54e765d542ebc50ae69"
+    },
+    {
+      "slug": "gitlab",
+      "title": "GitLab",
+      "source": "https://about.gitlab.com/press/press-kit/",
+      "guidelines": "https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/gitlab.svg",
+      "file": "gitlab.svg",
+      "sha256": "a9d6b675331588cae2381a7c6328d229d9867a227f1ac9e5d93c97ade23ba4f2"
+    },
+    {
+      "slug": "bitbucket",
+      "title": "Bitbucket",
+      "source": "https://atlassian.design/resources/logo-library",
+      "guidelines": "https://atlassian.design/foundations/logos",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/bitbucket.svg",
+      "file": "bitbucket.svg",
+      "sha256": "a51f0f2ecca7f0bb1cc6e9d211bf96e6eead768473c6f817a81f7150f36e52b6"
+    },
+    {
+      "slug": "visualstudiocode",
+      "title": "Visual Studio Code",
+      "kind": "publisher",
+      "source": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip",
+      "archiveMember": "visual-studio-code-icons/vscode.svg",
+      "guidelines": "https://code.visualstudio.com/brand",
+      "sourceFile": "assets/source/glyphs/visualstudiocode.svg",
+      "file": "visualstudiocode.svg",
+      "sha256": "74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6"
+    },
+    {
+      "slug": "jira",
+      "title": "Jira",
+      "source": "https://atlassian.design/resources/logo-library",
+      "guidelines": "https://atlassian.design/foundations/logos/",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/jira.svg",
+      "file": "jira.svg",
+      "sha256": "bcbb3e5234b41bf0bc99afcbf774ca3ba57a8e5c111b8493c464fed32e45f526"
+    },
+    {
+      "slug": "notion",
+      "title": "Notion",
+      "source": "https://www.notion.so",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/notion.svg",
+      "file": "notion.svg",
+      "sha256": "932ec17cf9b95ca94c4a367c66be0413ceaf8fade164168294667b0f25447679"
+    },
+    {
+      "slug": "slack",
+      "title": "Slack",
+      "source": "https://slack.com/brand-guidelines",
+      "guidelines": "https://slack.com/brand-guidelines",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/slack.svg",
+      "file": "slack.svg",
+      "sha256": "7fb79dc3d52efdbe88689dcc1f536c73681b3580e7eb8b5eca186e5f86efe1dd"
+    },
+    {
+      "slug": "discord",
+      "title": "Discord",
+      "source": "https://discord.com/branding",
+      "guidelines": "https://discord.com/branding",
+      "kind": "existing-catalog",
+      "sourceFile": "assets/svg/discord.svg",
+      "file": "discord.svg",
+      "sha256": "adace3c8d6b0db11c9105b12d94efabef6866d5208459668b7074efa8acf6ea5"
+    }
+  ]
+}
