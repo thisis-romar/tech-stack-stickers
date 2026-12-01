@@ -1,5 +1,7 @@
 # Sticker groups and GitHub Stars lists
 
+[Browse repositories by GitHub language](github-language-repository-index.md)
+
 Each public list has its own QR destination. The matched counts are deduplicated by repository within each group and come from the November 30 public repository snapshot. A repository can appear in multiple groups.
 
 | Stars list | Repos matched | Repos verified in list | Standalone QR | Print assets |
