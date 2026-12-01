@@ -1,5 +1,7 @@
 # Tech Stack Stickers
 
+**[Print the QR-backed language stickers](sheets/authored-languages/production/README.md)**
+
 **[Browse repository language QR codes](https://github.com/thisis-romar/tech-stack-stickers/blob/feature/github-language-sticker-sheets/docs/repository-language-qr/README.md)**
 
 ## Glyph group branches
