@@ -1,5 +1,7 @@
 # Sticker production sheets
 
+[Audit official SVG sources and colors for every glyph](sticker-glyph-color-audit.md)
+
 **[See exactly which repos contribute to each sticker percentage](sticker-repository-evidence.md)**
 
 [One-piece cut and Hugging Face color audit](sticker-cut-audit.md)
