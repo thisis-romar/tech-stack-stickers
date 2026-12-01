@@ -4,7 +4,7 @@ GitHub reported 14 languages and 119 repo–language memberships across 46 of th
 
 Each repository appears under every language for which GitHub returned a nonzero byte count. Each percentage is that language’s share within its own repository.
 
-[Download the CSV with byte counts](github-language-repository-memberships.csv) · [Sticker groups and Stars lists](sticker-star-lists.md)
+[Download the CSV with byte counts](github-language-repository-memberships.csv) · [Repository language QR codes](repository-language-qr/README.md) · [Sticker groups and Stars lists](sticker-star-lists.md)
 
 | GitHub language | Repositories |
 | --- | ---: |
