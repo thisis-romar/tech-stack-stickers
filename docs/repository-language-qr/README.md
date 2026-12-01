@@ -1,5 +1,7 @@
 # Repository language QR codes
 
+**[Print the 13 QR-backed language stickers](https://github.com/thisis-romar/tech-stack-stickers/blob/glyphs/authored-languages/sheets/authored-languages/production/README.md)** · [Print the Protocols sheet with HTML and CSS links](https://github.com/thisis-romar/tech-stack-stickers/blob/glyphs/protocols-standards-file-formats/sheets/protocols-standards-file-formats/production/repository-qr/README.md)
+
 Scan a code to open repositories for that language. The GitHub profile destinations use the language filter on the Repositories tab. The repository index destinations open matching sections of the public byte-count index for `thisis-romar` and `EMBLEM-NLP`.
 
 Profile URLs use `?tab=repositories&language=<value>`. C# uses `c%23`. The All repositories code opens the Repositories tab with no language selected.

@@ -1,5 +1,7 @@
 # Sticker production sheets
 
+**[Print the QR-backed repository language stickers](https://github.com/thisis-romar/tech-stack-stickers/blob/glyphs/authored-languages/sheets/authored-languages/production/README.md)**
+
 **[GitHub Stars lists and QR-backed sticker sheets](sticker-star-lists.md)**
 
 [Audit official SVG sources and colors for every glyph](sticker-glyph-color-audit.md)
