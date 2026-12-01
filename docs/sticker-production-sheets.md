@@ -1,5 +1,7 @@
 # Sticker production sheets
 
+**[GitHub Stars lists and QR-backed sticker sheets](sticker-star-lists.md)**
+
 [Audit official SVG sources and colors for every glyph](sticker-glyph-color-audit.md)
 
 **[See exactly which repos contribute to each sticker percentage](sticker-repository-evidence.md)**
