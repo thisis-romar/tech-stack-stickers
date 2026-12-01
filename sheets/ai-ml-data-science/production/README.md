@@ -1,5 +1,7 @@
 # AI, ML & Data Science production sheets
 
+**[QR-backed edition with the GitHub Stars link](stars-qr/README.md)**
+
 12 stickers at 1:1 on US Letter. The front cut has a nominal 2 mm white offset. The light and charcoal backs share the mirrored cut and all pie artwork.
 
 [Open the front and back preview](preview.png)
