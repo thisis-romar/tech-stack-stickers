@@ -1,5 +1,7 @@
 # 📐 Protocols & File Formats QR-backed stickers
 
+**[Open the QR edition with HTML and CSS repository links](../repository-qr/README.md)**
+
 [Open the GitHub Stars list](https://github.com/stars/thisis-romar/lists/protocols-file-formats) · [See the repository evidence](https://github.com/thisis-romar/tech-stack-stickers/blob/feature/github-language-sticker-sheets/docs/sticker-star-lists.md)
 
 | File | Links |
